@@ -26,7 +26,6 @@ class AashiGoyani:
     experience = "2+ years · production LLM, RAG & agentic AI systems"
     cloud      = ["AWS", "Azure", "GCP"]
     currently  = "Research Asst · Autonomous F1 Lane Detection (92%+ accuracy)"
-    superpower = "Sub-450ms RAG · 99% CI/CD success · 40% fewer deploy errors"
 ```
 
 ---
